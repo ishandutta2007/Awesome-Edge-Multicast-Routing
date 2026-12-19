@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Cloudflare Stream & Magic Transit Anycast/Multicast](https://cloudflare.com)**  
-
-  Global Anycast edge network and live video platform providing single-ingest WebRTC (WHIP/WHEP), RTMPS, and SRT distribution with adaptive bitrate encoding and global edge fan-out across 300+ cities.
-
-
-
-- **[Livepeer Studio](https://livepeer.studio)**  
-
-  Decentralized video infrastructure network and API platform distributing real-time transcoding and low-latency live stream routing across globally distributed GPU orchestrator nodes.
-
-
-
-- **[Wowza Video & Wowza Streaming Engine](https://wowza.com)**  
-
-  Enterprise live streaming and edge media routing platform supporting WebRTC, SRT, RTMP, HLS, and multi-target CDN/multicast origin-edge syndication.
-
-
-
-- **[Mux Video](https://mux.com)**  
-
-  Developer-first live and on-demand video API platform offering instant global ingest, just-in-time packaging, Low-Latency HLS (LL-HLS), and real-time QoE telemetry.
-
-
-
-- **[Agora](https://agora.io)**  
-
-  Software-Defined Real-Time Network (SD-RTN) delivering ultra-low-latency global audio, video, and interactive live-broadcast fan-out to millions of concurrent viewers.
-
-
-
-- **[Dolby.io / Millicast](https://dolby.com)**  
-
-  Sub-second WebRTC real-time streaming CDN engineered for massive-scale interactive broadcasts, sports betting, and live production monitoring with multi-region edge cascading.
-
-
-
-- **[AWS Elemental MediaLive & MediaPackage](https://amazon.com)**  
-
-  Broadcast-grade cloud video processing and just-in-time origin packaging service supporting CDI, SMPTE 2110, SRT, Zixi, and CloudFront global edge fan-out.
-
-
-
-- **[Akamai Media Delivery & Adaptive Media Delivery](https://akamai.com)**  
-
-  Carrier-integrated global edge network delivering massive-scale live events, multicast-assisted ABR (mABR), and low-latency chunked-encoded streaming worldwide.
-
-
-
-- **[Fastly Live Event Monitoring & Media Shield](https://fastly.com)**  
-
-  Programmable edge cloud accelerating live HLS/DASH segments with request collapsing, origin shielding, and real-time edge purging across global PoPs.
-
-
-
-- **[Edgio (formerly Limelight Networks) Media Delivery](https://edg.io)**  
-
-  High-capacity private global fiber backbone and edge caching network engineered for high-bitrate live broadcasts and large-scale media distribution.
+| Platform | Description | Starting Price | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Cloudflare Stream & Magic Transit Anycast/Multicast](https://cloudflare.com)** | Global Anycast edge network and live video platform providing single-ingest WebRTC (WHIP/WHEP), RTMPS, and SRT distribution with adaptive bitrate encoding and global edge fan-out across 300+ cities. | $5.00/mo per 1,000 minutes stored + $1.00 per 1,000 minutes delivered | No standalone free tier; Pro ($20/mo) and Business plans include 100 minutes stored and 10,000 minutes delivered/mo |
+| **[Livepeer Studio](https://livepeer.studio)** | Decentralized video infrastructure network and API platform distributing real-time transcoding and low-latency live stream routing across globally distributed GPU orchestrator nodes. | ~$0.0055/min for live ABR transcoding (~$0.0015/min storage, ~$0.0005/min delivery) | 1,000 free transcoding minutes/month (developer sandbox) |
+| **[Wowza Video & Wowza Streaming Engine](https://wowza.com)** | Enterprise live streaming and edge media routing platform supporting WebRTC, SRT, RTMP, HLS, and multi-target CDN/multicast origin-edge syndication. | $99/mo (Wowza Video Growth) / $195/mo (Streaming Engine Basic) | 30-day free trial for both Wowza Video and Wowza Streaming Engine |
+| **[Mux Video](https://mux.com)** | Developer-first live and on-demand video API platform offering instant global ingest, just-in-time packaging, Low-Latency HLS (LL-HLS), and real-time QoE telemetry. | $20/mo (Launch plan with $100 usage credit) or $0.0008/min delivery + $0.0024/min storage | 100,000 delivery minutes/mo, 10 stored on-demand video assets, 100,000 Mux Robots units/mo (no live streaming) |
+| **[Agora](https://agora.io)** | Software-Defined Real-Time Network (SD-RTN) delivering ultra-low-latency global audio, video, and interactive live-broadcast fan-out to millions of concurrent viewers. | $0.99 per 1,000 audio minutes; $3.99 per 1,000 720p HD video minutes | 10,000 free combined RTC minutes/month (voice, video, and interactive live streaming) |
+| **[Dolby.io / Millicast](https://dolby.com)** | Sub-second WebRTC real-time streaming CDN engineered for massive-scale interactive broadcasts, sports betting, and live production monitoring with multi-region edge cascading. | $495/mo (Standard tier with 500 GB CDN bandwidth) | 50 GB free data transfer/month (permanent free tier, no credit card required) |
+| **[AWS Elemental MediaLive & MediaPackage](https://amazon.com)** | Broadcast-grade cloud video processing and just-in-time origin packaging service supporting CDI, SMPTE 2110, SRT, Zixi, and CloudFront global edge fan-out. | ~$0.50+/hr for single-pipeline HD encoding (~$0.01/hr idle channel fee) | No dedicated MediaLive free tier; general AWS Free Tier includes 100 GB/mo outbound internet data transfer |
+| **[Akamai Media Delivery & Adaptive Media Delivery](https://akamai.com)** | Carrier-integrated global edge network delivering massive-scale live events, multicast-assisted ABR (mABR), and low-latency chunked-encoded streaming worldwide. | ~$0.03–$0.10/GB ($30–$100+/TB) via enterprise contract | No self-serve free tier; sales-assisted Proof of Concept (PoC) or 30-day / 15 TB trials on select Akamai products |
+| **[Fastly Live Event Monitoring & Media Shield](https://fastly.com)** | Programmable edge cloud accelerating live HLS/DASH segments with request collapsing, origin shielding, and real-time edge purging across global PoPs. | $50/mo minimum spend (~$0.12/GB NA/EU bandwidth + $0.0075 per 10k requests) | $50 free trial credit upon signup (non-production testing, no credit card required) |
+| **[Edgio (formerly Limelight Networks) Media Delivery](https://edg.io)** | High-capacity private global fiber backbone and edge caching network engineered for high-bitrate live broadcasts and large-scale media distribution. | ~$0.05–$0.06/GB (legacy 0–10 TB tier; wound down after Chapter 11) | No self-serve free tier; legacy sales-assisted enterprise Proof of Concept (PoC) only |
 
 
 
